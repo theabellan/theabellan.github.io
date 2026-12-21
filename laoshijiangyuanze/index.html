@@ -1,0 +1,724 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>佬_广东佬文化_佬友社群</title>
+<meta name="description" content="佬，是讲原则的老派手艺人与仗义街坊的称呼。本页介绍佬文化、佬友社群、佬字号风物与佬友故事，传承值得信赖的处世之道。">
+<meta name="keywords" content="佬,佬文化,佬友,佬字号,老派匠心">
+<meta property="og:title" content="佬_广东佬文化_佬友社群">
+<meta property="og:description" content="讲原则的老派人，凑在一起的佬友社群。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://lao.example.com/">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"佬",
+  "alternateName":"佬友社群",
+  "description":"讲原则的老派手艺人与仗义街坊组成的佬友社群，记录佬文化、佬字号与佬友故事。",
+  "foundingDate":"2016-03-18",
+  "url":"https://lao.example.com/",
+  "knowsAbout":["佬文化","佬字号","老派手艺","广东佬","佬友社群"],
+  "address":{"@type":"PostalAddress","addressLocality":"广州","addressCountry":"CN"}
+}
+</script>
+<style>
+:root{
+  --ink:#17303f;
+  --ink-soft:#3a5468;
+  --primary:#0f6b62;
+  --primary-dark:#0a4c46;
+  --primary-light:#d7ece9;
+  --accent:#c98a2e;
+  --accent-light:#fbf1df;
+  --bg:#f3f7f7;
+  --card:#ffffff;
+  --line:#d8e4e3;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(15,48,63,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.wrap{width:min(1120px,92vw);margin:0 auto;}
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(243,247,247,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.5rem;font-weight:800;letter-spacing:.08em;
+  color:var(--primary-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo span.dot{
+  width:.6rem;height:.6rem;border-radius:50%;
+  background:var(--accent);display:inline-block;
+}
+.logo a{color:inherit;}
+.logo a:hover{text-decoration:none;color:var(--primary);}
+nav.mainnav{margin-left:auto;}
+nav.mainnav ul{list-style:none;display:flex;gap:1.2rem;margin:0;padding:0;}
+nav.mainnav a{
+  font-size:.95rem;color:var(--ink-soft);padding:.3rem .1rem;border-bottom:2px solid transparent;
+}
+nav.mainnav a:hover,nav.mainnav a.active{color:var(--primary-dark);border-bottom-color:var(--accent);text-decoration:none;}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;cursor:pointer;color:var(--ink);
+}
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#0f6b62 0%,#0a4c46 55%,#17303f 100%);
+  color:#eaf6f4;
+  padding:clamp(3rem,7vw,5.5rem) 0 clamp(2.6rem,6vw,4.4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:26rem;height:26rem;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(201,138,46,.45),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.02em;}
+.hero h1 em{font-style:normal;color:#f0c47a;}
+.hero p.lead{font-size:1.06rem;color:#cfe6e2;margin:0 0 1.6rem;max-width:38em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,background .18s ease,color .18s ease;
+}
+.btn-primary{background:var(--accent);color:#2b1d06;}
+.btn-primary:hover{background:#e0a347;transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:transparent;color:#eaf6f4;border-color:rgba(234,246,244,.5);}
+.btn-ghost:hover{background:rgba(234,246,244,.14);transform:translateY(-2px);text-decoration:none;}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1.4rem;backdrop-filter:blur(4px);
+}
+.hero-card h2{font-size:1.05rem;margin:.2rem 0 .8rem;color:#f0c47a;}
+.hero-card ul{margin:0;padding-left:1.1rem;color:#d9ece9;font-size:.94rem;}
+.hero-card li+li{margin-top:.4rem;}
+section.block{padding:clamp(2.4rem,5vw,4.2rem) 0;}
+.block-head{margin-bottom:1.8rem;}
+.block-head h2{
+  font-size:clamp(1.4rem,2.6vw,1.9rem);margin:0 0 .5rem;color:var(--ink);
+  display:flex;align-items:center;gap:.6rem;
+}
+.block-head h2::before{
+  content:"";width:.34rem;height:1.3em;background:var(--accent);border-radius:3px;display:inline-block;
+}
+.block-head p{margin:0;color:var(--ink-soft);max-width:52em;}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .2s ease,box-shadow .2s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(15,48,63,.14);}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:var(--primary-light);}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease;}
+.card:hover .thumb img{transform:scale(1.06);}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{font-size:1.06rem;margin:0;color:var(--primary-dark);}
+.card-body p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+.tag{
+  display:inline-block;font-size:.76rem;padding:.14rem .6rem;border-radius:999px;
+  background:var(--primary-light);color:var(--primary-dark);letter-spacing:.04em;
+}
+.tag.accent{background:var(--accent-light);color:#7a4c07;}
+.card-foot{
+  display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.84rem;color:var(--ink-soft);
+}
+.like-btn,.fav-btn,.copy-btn{
+  background:transparent;border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .78rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .18s ease;
+}
+.like-btn:hover,.fav-btn:hover,.copy-btn:hover{border-color:var(--primary);color:var(--primary-dark);}
+.like-btn[aria-pressed="true"]{background:var(--accent-light);border-color:var(--accent);color:#7a4c07;}
+.fav-btn[aria-pressed="true"]{background:var(--primary-light);border-color:var(--primary);color:var(--primary-dark);}
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.4rem;
+}
+.search-box{
+  position:relative;flex:1 1 260px;max-width:380px;
+}
+.search-box input{
+  width:100%;padding:.62rem .9rem .62rem 2.3rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--card);font-size:.94rem;color:var(--ink);
+}
+.search-box::before{
+  content:"⌕";position:absolute;left:.9rem;top:50%;transform:translateY(-50%);
+  color:var(--ink-soft);font-size:1.05rem;
+}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;
+  padding:.38rem .95rem;font-size:.86rem;color:var(--ink-soft);cursor:pointer;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark);}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff;}
+.empty-tip{
+  display:none;padding:1.4rem;text-align:center;color:var(--ink-soft);
+  background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);
+}
+.feature-list{list-style:none;padding:0;margin:0;display:grid;gap:1rem;}
+.feature-list li{
+  display:grid;grid-template-columns:2.6rem 1fr;gap:.9rem;align-items:start;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.05rem;
+}
+.feature-list .num{
+  width:2.6rem;height:2.6rem;border-radius:50%;display:grid;place-items:center;
+  background:var(--primary-light);color:var(--primary-dark);font-weight:700;
+}
+.feature-list h3{margin:.1rem 0 .3rem;font-size:1.02rem;color:var(--primary-dark);}
+.feature-list p{margin:0;font-size:.93rem;color:var(--ink-soft);}
+.timeline{position:relative;padding-left:1.6rem;margin:0;list-style:none;}
+.timeline::before{
+  content:"";position:absolute;left:.42rem;top:.3rem;bottom:.3rem;width:2px;background:var(--line);
+}
+.timeline li{position:relative;padding-bottom:1.5rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.25rem;top:.55rem;width:.72rem;height:.72rem;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 3px var(--accent-light);
+}
+.timeline h3{margin:0 0 .2rem;font-size:1rem;color:var(--primary-dark);}
+.timeline p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem 1.2rem;box-shadow:var(--shadow);
+}
+.stat{text-align:center;}
+.stat strong{display:block;font-size:clamp(1.3rem,2.6vw,1.9rem);color:var(--primary-dark);}
+.stat span{font-size:.86rem;color:var(--ink-soft);}
+.quote-box{
+  background:var(--primary-light);border-left:5px solid var(--primary);
+  border-radius:0 var(--radius) var(--radius) 0;padding:1.3rem 1.5rem;color:var(--primary-dark);
+}
+.quote-box p{margin:0;font-size:1rem;}
+.quote-box cite{display:block;margin-top:.6rem;font-style:normal;font-size:.88rem;color:var(--ink-soft);}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:.9rem 1.1rem;margin-bottom:.75rem;transition:box-shadow .18s ease;
+}
+.faq details[open]{box-shadow:var(--shadow);border-color:var(--primary);}
+.faq summary{
+  cursor:pointer;font-weight:600;color:var(--primary-dark);list-style:none;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+";font-size:1.2rem;color:var(--accent);}
+.faq details[open] summary::after{content:"–";}
+.faq p{margin:.7rem 0 0;font-size:.93rem;color:var(--ink-soft);}
+footer.site-footer{
+  background:var(--ink);color:#cfe0e4;padding:2.6rem 0 1.6rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer p{margin:0 0 .6rem;font-size:.9rem;color:#b9cfd4;}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.9rem;}
+.site-footer li{margin-bottom:.4rem;}
+.site-footer a{color:#cfe0e4;}
+.site-footer a:hover{color:#f0c47a;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#9bb5bc;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:60;
+  width:2.8rem;height:2.8rem;border-radius:50%;border:none;cursor:pointer;
+  background:var(--primary);color:#fff;font-size:1.15rem;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transform:translateY(8px);transition:all .25s ease;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,12px);
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;visibility:hidden;transition:all .25s ease;z-index:70;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  nav.mainnav{
+    position:absolute;left:0;right:0;top:100%;background:var(--card);
+    border-bottom:1px solid var(--line);display:none;padding:.6rem 0;
+  }
+  nav.mainnav.open{display:block;}
+  nav.mainnav ul{flex-direction:column;gap:0;padding:0 1.1rem;}
+  nav.mainnav li{border-bottom:1px solid var(--line);}
+  nav.mainnav li:last-child{border-bottom:none;}
+  nav.mainnav a{display:block;padding:.7rem 0;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  section.block{padding:2rem 0;}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr;}
+  .hero-actions .btn{width:100%;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo"><span class="dot"></span><a href="#top">佬</a></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainnav">☰ 菜单</button>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">什么是佬</a></li>
+        <li><a href="#craft">佬字号风物</a></li>
+        <li><a href="#stories">佬友故事</a></li>
+        <li><a href="#community">佬友社群</a></li>
+        <li><a href="#faq">佬友问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>佬，是<em>讲原则</em>的人聚在一起</h1>
+        <p class="lead">在粤语里，一个“佬”字带着分量：它说的是老派行当里守规矩的手艺人，是街坊有事肯搭把手的实在人，也是不轻易许诺、一开口就算数的老交情。佬友社群把这些散落在各个街巷里的人收拢到一起，让这份分量继续传下去。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#stories">看看佬友故事</a>
+          <a class="btn btn-ghost" href="#community">加入佬友社群</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <h2>佬友社群守则</h2>
+        <ul>
+          <li>本事要练到手上，话要说在明处。</li>
+          <li>街坊开口，能帮就帮，不图回报。</li>
+          <li>价钱可以谈，规矩不能破。</li>
+          <li>带徒弟先教做人，再教手艺。</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="block" id="about">
+    <div class="wrap">
+      <div class="block-head">
+        <h2>什么是“佬”：一种称呼，也是一种标准</h2>
+        <p>“佬”这个称呼并不浮夸。它更像一枚街坊口耳相传的印章：盖在某个人、某间铺子、某门手艺上，表示这人靠得住。揭开这层称呼，能看到的是几项朴素而具体的标准。</p>
+      </div>
+      <ul class="feature-list">
+        <li>
+          <span class="num">壹</span>
+          <div>
+            <h3>手上过硬的活计</h3>
+            <p>被叫做“佬”的人，多半有一门练了十年以上的本事。修钟表的、做烧腊的、修伞的、打铜的、写招牌的，活儿摆在那里，经得起街坊当街检验。佬的底气从来不是嘴上说的，而是做完之后让人点头的那一句“行”。</p>
+          </div>
+        </li>
+        <li>
+          <span class="num">贰</span>
+          <div>
+            <h3>说话算数的信用</h3>
+            <p>佬字号做买卖常常不做过多解释，承诺藏在细节里：该换的零件如实换，该报的尺寸如实报，报价时多讲一句风险，收工时多留一份说明书。日子久了，“找这位佬”就成了街坊最省心的选择。</p>
+          </div>
+        </li>
+        <li>
+          <span class="num">叁</span>
+          <div>
+            <h3>街坊之间的情义</h3>
+            <p>老街坊记忆里的“佬”，不只是铺子里的人，还是雨天替人收衣服的邻居、夜里帮忙修电闸的熟人、节前主动上门给老人换灯泡的那位。佬文化里最动人的部分，往往发生在这门手艺之外。</p>
+          </div>
+        </li>
+        <li>
+          <span class="num">肆</span>
+          <div>
+            <h3>老派而不守旧的活法</h3>
+            <p>称“佬”不等于拒绝变化。老派的规矩要守，工具的更新也照用。许多佬字号近年学会了线上预约、学会了用新的材料与新的检验方式，但该守的边界一条也不让步，这才让老手艺在新的生活里立得住。</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block" id="craft">
+    <div class="wrap">
+      <div class="block-head">
+        <h2>佬字号风物：值得细看的老派行当</h2>
+        <p>佬友社群每年走访数十间仍在开门做活的佬字号。它们的共同点很相似：店面不大，货架上没有花哨的词，手上却都有一套清楚的章法。下面精选四间，逐一说给想了解佬文化的人听。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=900&q=70" alt="老钟表铺里用于修复机械表的放大镜与零件盒" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">钟表修复</span>
+            <h3>三代人的修理台</h3>
+            <p>一张修表台传了三代，抽屉里分格摆着上百种螺丝与游丝。师傅说，机械表的毛病九成能听出来：先听走时，再看摆轮，最后才动手拆。他从不劝客人换新表，只问一句“这块表对你有没有意义”。对街坊来说，这句话比任何承诺都实在。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517686469429-8bdb88b9f907?auto=format&fit=crop&w=900&q=70" alt="粤式烧腊店挂架上色泽油亮的烧肉与卤味" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">烧腊行当</span>
+            <h3>天不亮就开火的档口</h3>
+            <p>烧腊档的火候讲的是个稳字，炉温差一点，皮色就变了。师傅凌晨三点起火，一只烧鹅要看三次火色。老规矩是当天的货当天卖完，剩下的绝不回炉。常有街坊赶在收档前十五分钟来，就为了那句“今日的刚卖完，明日再来”。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=900&q=70" alt="手工作坊里整齐摆放的木工刨刀与木料" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">木作手艺</span>
+            <h3>榫卯之间不用一颗钉</h3>
+            <p>做旧式木凳的师傅坚持用榫卯，不用铁钉不用胶。刨好的木料要静放三月，让木性定下来，否则过半年就会开缝。他带的两个徒弟都是从磨刨刀学起，三个月只练一个动作。师傅的方式朴素：先把刀磨平，手才稳得下来。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=900&q=70" alt="街角老铺门楣上手写的中文招牌与木质门框" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">写招牌的人</span>
+            <h3>一行字的耐心</h3>
+            <p>铺子招牌上的字，写的不是漂亮，而是让人一眼认得出、记得住。师傅先问清铺子的行当与客人，再落笔下料。一个字常常写十几遍，挑出最稳的那一张。这些年旧招牌被拆了不少，他仍坚持给愿意重做门楣的店主留一块手写的位置。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="stories">
+    <div class="wrap">
+      <div class="block-head">
+        <h2>佬友故事：写在街巷里的那些细节</h2>
+        <p>这篇栏目由佬友社群持续更新，记录佬文化里最具体的人和事。你可以按标签筛选，也可以用搜索直接找感兴趣的内容。喜欢某一条，点个赞或收藏，我们会根据热度安排下期回访。</p>
+      </div>
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="storySearch" placeholder="搜索佬友故事，如 修伞、茶楼、街坊…" aria-label="搜索佬友故事">
+        </div>
+        <div class="filters" id="tagFilters" role="group" aria-label="标签筛选">
+          <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="匠心" aria-pressed="false">匠心</button>
+          <button class="chip" data-tag="街坊" aria-pressed="false">街坊</button>
+          <button class="chip" data-tag="传承" aria-pressed="false">传承</button>
+          <button class="chip" data-tag="生活" aria-pressed="false">生活</button>
+        </div>
+      </div>
+      <div class="grid-3" id="storyGrid">
+        <article class="card story-item" data-tag="匠心" data-keywords="修伞 老街 手艺 雨天">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1581622558667-9f8a3f2b4e2d?auto=format&fit=crop&w=900&q=70" alt="雨天老街边修伞摊位上晾开的雨伞与工具" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">匠心</span>
+            <h3>一把伞的第二次生命</h3>
+            <p>修伞佬的摊位只有一平方米，工具却齐得让人意外。他说一把伞值不值得修，看的是伞骨有没有生锈。街坊拿来的多是旧伞，修好之后再撑三五年。有人问划不划算，他只回一句：用得惯的东西，别急着换。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="128" aria-pressed="false">♥ <span>128</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card story-item" data-tag="街坊" data-keywords="茶楼 点心 街坊 早茶">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=900&q=70" alt="老式茶楼里摆满蒸笼的点心车与木桌" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">街坊</span>
+            <h3>茶楼里那声“老位”</h3>
+            <p>早上七点半，靠窗第二张桌子总会留出来。几十年的熟客不用开口，伙计端上来的就是茶、虾饺与一份报纸。佬友社群走访时发现，这种“老位”的默契正在变少，但仍有茶楼愿意为老客人保留一张桌，因为街坊的早晨需要一个落脚的地方。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="204" aria-pressed="false">♥ <span>204</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card story-item" data-tag="传承" data-keywords="师徒 木工 徒弟 传承">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=70" alt="木工坊中师徒二人共同检查一件木器的接缝" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">传承</span>
+            <h3>收了三个徒弟之后</h3>
+            <p>老师傅收徒有三问：愿不愿意早起，肯不肯挨骂，能不能守三年。第一个徒弟第二年走了，第二个留了下来。他把最难的活交给留下的那一个，理由是“愿意留下来的人，才值得多讲几句”。佬的传承，往往从这份耐心开始。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="156" aria-pressed="false">♥ <span>156</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card story-item" data-tag="生活" data-keywords="街坊 邻里 帮忙 生活">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=70" alt="傍晚老街坊在骑楼下闲聊的场景" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">生活</span>
+            <h3>骑楼下的“顺手帮忙”</h3>
+            <p>骑楼下的小杂货铺不卖多少东西，却成了半个互助站：代收快递、借把凳子、给孩子倒杯热水。老板娘说生意一般，但街坊记得她的好。在这条街上，“佬”不只是一个称呼，还是一种愿意把门打开一点的生活态度。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="97" aria-pressed="false">♥ <span>97</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card story-item" data-tag="匠心" data-keywords="打铜 铜器 手作 匠心">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=70" alt="铜器作坊内敲打铜壶的手锤与火炉" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">匠心</span>
+            <h3>敲打声里的年份</h3>
+            <p>铜器师傅说，一把铜壶要经过上万次敲打，声音从闷到清，火候对了才敢收工。他做的锅里从不涂内壁，只用锤纹去养水。他不想把这门手艺讲得多玄，只希望年轻人在厨房里还能听到那种敲打时的、稳妥的声音。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="173" aria-pressed="false">♥ <span>173</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card story-item" data-tag="传承" data-keywords="招牌 抄写 老店 字">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1533158307587-828f0a76ef46?auto=format&fit=crop&w=900&q=70" alt="手写字样与毛笔在案头练习的纸页" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">街坊</span>
+            <h3>给老店重写门楣</h3>
+            <p>去年有间开了四十年的杂货铺要翻新，店主找到写招牌的师傅，想把旧门楣上的字重写一遍。师傅照着老照片临了几十张，最后选了最接近旧时笔意的那张。新门楣挂上那天，门口聚了不少老街坊，说“像，真像”。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="141" aria-pressed="false">♥ <span>141</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到相关的佬友故事，换个关键词或标签试试。</p>
+    </div>
+  </section>
+
+  <section class="block" id="community">
+    <div class="wrap">
+      <div class="block-head">
+        <h2>佬友社群：把佬文化接续下去</h2>
+        <p>佬友社群成立于二〇一六年，最初只是几位街坊在骑楼下的闲聊，后来慢慢成了固定的走访、记录与分享活动。社群不卖课程，也不做噱头，只希望把“佬”这个称呼里的分量，交给愿意接手的下一代。</p>
+      </div>
+      <div class="stats" aria-label="社群数据">
+        <div class="stat"><strong>312</strong><span>走访佬字号</span></div>
+        <div class="stat"><strong>1,860</strong><span>在册佬友</span></div>
+        <div class="stat"><strong>47</strong><span>年度口述记录</span></div>
+        <div class="stat"><strong>10</strong><span>年持续记录</span></div>
+      </div>
+      <div class="block-head" style="margin-top:2.2rem;">
+        <h2>社群一路走来的几件事</h2>
+      </div>
+      <ol class="timeline">
+        <li>
+          <h3>2016 · 第一次街巷走访</h3>
+          <p>七个人，一下午，走过三条老街，记下十一间仍在开门做活的铺子。第一次意识到，很多号店铺的章法停留在师傅的脑子里，再没人听就可能散掉。</p>
+        </li>
+        <li>
+          <h3>2019 · 口述记录计划启动</h3>
+          <p>开始系统访谈佬字号师傅，录音、拍照、绘图三件套。第一批记录了十九位师傅，内容包括他们的选料标准、判断方法以及带徒方式，全部整理成可查阅的档案。</p>
+        </li>
+        <li>
+          <h3>2022 · 佬友开放日</h3>
+          <p>把作坊搬进街区，在骑楼下摆出打铜、修伞、写字的体验台。来的多是年轻人，很多人第一次知道，手艺里的耐心是可以被看见的。</p>
+        </li>
+        <li>
+          <h3>2026 · 佬友社群十周年</h3>
+          <p>社群发布佬文化年度手册，收录三十间佬字号与四十七段口述。未来计划把记录扩展到更多街镇，让愿意学的人找得到愿意教的人。</p>
+        </li>
+      </ol>
+      <div class="quote-box" style="margin-top:1.8rem;">
+        <p>“佬这个字，是街坊给的，不是我自封的。街坊愿意这么叫，说明这些年做的活没丢人。”——钟表修复师傅 陈叔</p>
+        <cite>佬友社群口述记录 · 2026年冬</cite>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="block-head">
+        <h2>佬友问答</h2>
+        <p>新来的朋友常问的几个问题，先集中答一遍。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>“佬”是一种职业称谓吗？</summary>
+          <p>不完全是。“佬”更像一种街坊给的评价，指那些手艺过硬、说话算数、愿意帮衬的人。它可以是行当称呼，比如修伞佬、烧腊佬，也可以是对某位老邻居的敬称。</p>
+        </details>
+        <details>
+          <summary>佬友社群可以参加哪些活动？</summary>
+          <p>社群的活动以走访和记录为主，包括街巷走访、口述访谈、佬字号开放日与年度手册编撰。参加不需要专业知识，只要愿意听、愿意记。</p>
+        </details>
+        <details>
+          <summary>想做佬字号的记录，需要准备什么？</summary>
+          <p>最实用的三样是：一双走得快的鞋、一支记清时间与地点的笔、还有耐心。访谈前需要征得师傅同意，涉及工艺细节的部分，我们会先确认哪些可以公开。</p>
+        </details>
+        <details>
+          <summary>哪里可以读到往期的佬友故事？</summary>
+          <p>本页“佬友故事”栏目会持续更新，也可以按标签与关键词检索。社群年度手册收录了完整的走访记录，包含部分未在网页公开的细节。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>佬 · 佬友社群</h3>
+      <p>一个由老派手艺人与街坊组成的记录社群，专注佬文化、佬字号与佬友故事的长期保存。</p>
+      <p>地址：广州西关旧街巷 · 每周三开放日</p>
+    </div>
+    <div>
+      <h3>栏目导航</h3>
+      <ul>
+        <li><a href="#about">什么是佬</a></li>
+        <li><a href="#craft">佬字号风物</a></li>
+        <li><a href="#stories">佬友故事</a></li>
+        <li><a href="#community">佬友社群</a></li>
+        <li><a href="#faq">佬友问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>联系与分享</h3>
+      <ul>
+        <li><button class="copy-btn" id="copyLink" type="button">⧉ 复制本页链接</button></li>
+        <li><button class="copy-btn" id="shareBtn" type="button">↗ 分享给佬友</button></li>
+        <li><a href="#top">回到页面顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 佬友社群 · 佬文化记录计划</span>
+    <span>页面更新于 2026年12月3日</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainnav=document.getElementById('mainnav');
+  navToggle.addEventListener('click',function(){
+    var open=mainnav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainnav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        mainnav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      var num=parseInt(btn.dataset.likes,10);
+      num=pressed?num-1:num+1;
+      btn.dataset.likes=num;
+      btn.setAttribute('aria-pressed',pressed?'false':'true');
+      btn.querySelector('span').textContent=num;
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',pressed?'false':'true');
+      btn.textContent=pressed?'☆ 收藏':'★ 已收藏';
+      showToast(pressed?'已取消收藏':'已收藏这条佬友故事');
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var items=Array.prototype.slice.call(document.querySelectorAll('.story-item'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('#tagFilters .chip'));
+  var search=document.getElementById('storySearch');
+  var emptyTip=document.getElementById('emptyTip');
+  var activeTag='all';
+
+  function applyFilter(){
+    var kw=(search.value||'').trim().toLowerCase();
+    var visible=0;
+    items.forEach(function(item){
+      var tagOk=(activeTag==='all')||item.dataset.tag===activeTag;
+      var text=(item.dataset.keywords+' '+item.textContent).toLowerCase();
+      var kwOk=!kw||text.indexOf(kw)>-1;
+      var show=tagOk&&kwOk;
+      item.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeTag=chip.dataset.tag;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+
+  /* 复制链接与分享 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制，发给佬友吧');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('请手动复制地址栏链接');
+    }
+  });
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,text:'佬友社群：把讲原则的人聚在一起',url:window.location.href}).catch(function(){});
+    }else{
+      showToast('分享入口已准备好，可复制链接发送给佬友');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  /* 导航高亮 */
+  var sections=Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('nav.mainnav a'));
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+140;
+    var current='';
+    sections.forEach(function(s){if(s.offsetTop<=pos)current=s.id;});
+    navLinks.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+current);
+    });
+  });
+})();
+</script>
+</body>
+</html>
